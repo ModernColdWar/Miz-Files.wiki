@@ -43,8 +43,14 @@ From your install folder again, open `C:\Program Files\Eagle Dynamics\DCS World 
 --test_addNeutralCoalition = true
 ```
 ### Check warehouses 
+You can check the warehouses by entering the mission editor and clicking on an airfield, then open the warehouse. If they are screwed 
 
-
+1. Create brand new mission and save it
+2. Extract the warehouses file from it (after unzipping)
+3. Unzip (a copy of) the current mission file
+4. Replace the warehouses in the current mission with the one from the fresh one
+5. Zip it back up to a MIZ file
+6. Redo all the Fox3/GPS warehouse restrictions (the boring bit)
 	
 
 
