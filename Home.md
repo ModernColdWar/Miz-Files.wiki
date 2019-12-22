@@ -1,6 +1,6 @@
 # Welcome to the Red Storm Rising (RSR) Admin wiki!
 
-## After ED patch the following needs to be done and checked prior to editing miz files or any files really complete the following:
+### After ED patch the following needs to be done and checked prior to editing miz files or any files really complete the following:
 
  1. Edit your files for mission editing, from your install folder (not saved games), open `Scripts/MissionScripting.lua`
  	A. Comment out all the lines in the do block below the sanitization function with `-\-`.  This allows the LUA engine access to 		the file system. It should look similar to:
