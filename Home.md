@@ -4,7 +4,6 @@
 
 # Guides and Help
 * [CSAR and Life Points](https://github.com/ModernColdWar/Miz-Files/wiki/CSAR-and-Life-Points)
-
      * [CSAR in Huey](url)
      * [CSAR in Mi-8](url)
 
