@@ -4,3 +4,5 @@ When editing the .miz file in the mission editor four copies will need to be sav
 * AM-Cloudy | Partly Cloudy - Afternoon 1000-1400
 * PM-Stormy | Stormy - Evening 1400-1800
 * PM-Clear-Dark | Clear - Night 1800-2200
+## Placing them in the Rotation
+Once you get them saved you are ready to upload them to GITHUB and the server. The order should be based on whatever is currently running on the mission. So if AM-Cloudy is currently running, then PM-Stormy should be the next mission to run, followed by PM-Clear-Dark, AM-Clear, and AM-Cloudy.
